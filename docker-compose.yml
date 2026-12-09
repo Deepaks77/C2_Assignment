@@ -1,0 +1,20 @@
+services:
+  api:
+    build: ./backend
+    env_file: .env   # ANTHROPIC_API_KEY and the team API keys
+    ports:
+      - "3000:3000"   # REST (POST /ask ...) and MCP (POST /mcp)
+    volumes:
+      - ./data/docs:/app/data/docs:ro   # the documents
+      - ./backend/data:/app/backend/data # the built index
+      - ./logs:/app/logs                 # audit log (logs/audit.log)
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    ports:
+      - "8080:80"     # React UI
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped

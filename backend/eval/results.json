@@ -1,0 +1,2003 @@
+{
+  "generated_at": "2026-12-09T14:52:19.511Z",
+  "config": {
+    "modelFast": "claude-haiku-5-5",
+    "modelAnswer": "claude-haiku-5-5",
+    "chunkMode": "subsection",
+    "minScore": 1
+  },
+  "retrieval": {
+    "summary": {
+      "mode": "subsection",
+      "questions": 35,
+      "hit_at_1": 31,
+      "hit_at_5": 35,
+      "mrr": 0.938095238095238,
+      "min_answerable_top1_score": 1.7430589199066162,
+      "max_refusal_top1_score": 4.097262382507324,
+      "threshold": 1
+    },
+    "rows": [
+      {
+        "id": 1,
+        "part": "A",
+        "key": "hr",
+        "top1": "hr-leave-policy#annual-leave",
+        "top1_score": 9.367562294006348,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "hr-leave-policy#annual-leave",
+          "hr-leave-policy#sick-leave",
+          "all-employee-handbook#7.2",
+          "all-employee-handbook#23.5",
+          "all-employee-handbook#26.2"
+        ]
+      },
+      {
+        "id": 2,
+        "part": "A",
+        "key": "hr",
+        "top1": "hr-leave-policy#annual-leave",
+        "top1_score": 7.915127754211426,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "hr-leave-policy#annual-leave",
+          "all-employee-handbook#7.2",
+          "all-employee-handbook#18.4",
+          "hr-leave-policy#requesting-leave",
+          "hr-leave-policy#sick-leave"
+        ]
+      },
+      {
+        "id": 3,
+        "part": "A",
+        "key": "hr",
+        "top1": "hr-salary-bands#band-structure",
+        "top1_score": 5.947094440460205,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "hr-salary-bands#band-structure",
+          "hr-salary-bands#annual-bonus",
+          "hr-salary-bands#salary-reviews",
+          "hr-salary-bands#confidentiality",
+          "all-employee-handbook#26.5"
+        ]
+      },
+      {
+        "id": 4,
+        "part": "A",
+        "key": "hr",
+        "top1": "hr-disciplinary-process#investigation",
+        "top1_score": 8.938376426696777,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "hr-disciplinary-process#investigation",
+          "all-employee-handbook#19.8",
+          "hr-disciplinary-process#appeals",
+          "all-employee-handbook#17.4",
+          "hr-leave-policy#requesting-leave"
+        ]
+      },
+      {
+        "id": 5,
+        "part": "A",
+        "key": "hr",
+        "top1": "all-it-security-handbook#devices",
+        "top1_score": 8.011489868164062,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-it-security-handbook#devices",
+          "all-employee-handbook#26.3",
+          "all-employee-handbook#9.3",
+          "all-employee-handbook#11.3",
+          "all-employee-handbook#9.2"
+        ]
+      },
+      {
+        "id": 6,
+        "part": "A",
+        "key": "finance",
+        "top1": "finance-expense-policy#meal-allowance",
+        "top1_score": 9.648180961608887,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "finance-expense-policy#meal-allowance",
+          "all-employee-handbook#21.2",
+          "finance-expense-policy#accommodation",
+          "all-employee-handbook#21.9",
+          "all-employee-handbook#22.3"
+        ]
+      },
+      {
+        "id": 7,
+        "part": "A",
+        "key": "finance",
+        "top1": "finance-budget-approval#vendor-quotes",
+        "top1_score": 4.739635467529297,
+        "hit1": false,
+        "hit5": true,
+        "rr": 0.5,
+        "top5": [
+          "finance-budget-approval#vendor-quotes",
+          "finance-budget-approval#approval-limits",
+          "finance-budget-approval#overspend",
+          "all-code-of-conduct#gifts-and-hospitality",
+          "all-employee-handbook#5.4"
+        ]
+      },
+      {
+        "id": 8,
+        "part": "A",
+        "key": "finance",
+        "top1": "finance-audit-checklist#record-retention",
+        "top1_score": 9.728997230529785,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "finance-audit-checklist#record-retention",
+          "finance-expense-policy#receipts-and-claims",
+          "finance-audit-checklist#month-end-close",
+          "all-employee-handbook#11.6",
+          "all-employee-handbook#26.3"
+        ]
+      },
+      {
+        "id": 9,
+        "part": "A",
+        "key": "finance",
+        "top1": "finance-expense-policy#air-travel",
+        "top1_score": 4.214200973510742,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "finance-expense-policy#air-travel",
+          "all-employee-handbook#21.8",
+          "all-employee-handbook#21.5",
+          "all-employee-handbook#21.6",
+          "all-employee-handbook#21.9"
+        ]
+      },
+      {
+        "id": 10,
+        "part": "A",
+        "key": "finance",
+        "top1": "all-incident-runbook#response-times",
+        "top1_score": 8.269777297973633,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-incident-runbook#response-times",
+          "all-employee-handbook#13.6",
+          "all-incident-runbook#escalation",
+          "all-employee-handbook#19.8",
+          "all-incident-runbook#post-incident-review"
+        ]
+      },
+      {
+        "id": 11,
+        "part": "A",
+        "key": "general",
+        "top1": "all-office-holiday-list#office-hours",
+        "top1_score": 7.369764804840088,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-office-holiday-list#office-hours",
+          "all-employee-handbook#3.2",
+          "all-employee-handbook#26.1",
+          "all-office-holiday-list#year-end-shutdown",
+          "all-office-holiday-list#company-holidays"
+        ]
+      },
+      {
+        "id": 12,
+        "part": "A",
+        "key": "general",
+        "top1": "all-code-of-conduct#conflicts-of-interest",
+        "top1_score": 8.841665267944336,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-code-of-conduct#conflicts-of-interest",
+          "all-employee-handbook#17.6",
+          "all-employee-handbook#3.8",
+          "all-employee-handbook#27.2",
+          "all-employee-handbook#17.4"
+        ]
+      },
+      {
+        "id": 13,
+        "part": "A",
+        "key": "general",
+        "top1": "all-it-security-handbook#passwords-and-access",
+        "top1_score": 6.362686634063721,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-it-security-handbook#passwords-and-access",
+          "all-employee-handbook#11.2",
+          "all-employee-handbook#26.3",
+          "all-employee-handbook#27.4",
+          "all-it-security-handbook#devices"
+        ]
+      },
+      {
+        "id": 14,
+        "part": "A",
+        "key": "general",
+        "top1": "all-office-holiday-list#company-holidays",
+        "top1_score": 9.94786548614502,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-office-holiday-list#company-holidays",
+          "all-employee-handbook#16.6",
+          "all-employee-handbook#23.4",
+          "all-employee-handbook#23.5",
+          "all-employee-handbook#23.3"
+        ]
+      },
+      {
+        "id": 15,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#5.3",
+        "top1_score": 7.149171829223633,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#5.3",
+          "all-employee-handbook#26.1",
+          "all-employee-handbook#21.4",
+          "all-employee-handbook#27.4",
+          "all-employee-handbook#4.1"
+        ]
+      },
+      {
+        "id": 16,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#5.4",
+        "top1_score": 6.986230850219727,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#5.4",
+          "all-employee-handbook#26.1",
+          "all-employee-handbook#22.3",
+          "all-employee-handbook#25.1",
+          "all-employee-handbook#21.2"
+        ]
+      },
+      {
+        "id": 17,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#6.6",
+        "top1_score": 7.542697906494141,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#6.6",
+          "all-employee-handbook#24.8",
+          "all-employee-handbook#26.4",
+          "all-employee-handbook#25.1",
+          "all-employee-handbook#6.7"
+        ]
+      },
+      {
+        "id": 18,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#7.4",
+        "top1_score": 4.787850379943848,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#7.4",
+          "all-employee-handbook#18.4",
+          "all-employee-handbook#21.3",
+          "all-employee-handbook#26.2",
+          "all-employee-handbook#7.1"
+        ]
+      },
+      {
+        "id": 19,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#8.3",
+        "top1_score": 1.9156084060668945,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#8.3",
+          "all-employee-handbook#26.2",
+          "all-employee-handbook#25.1",
+          "all-employee-handbook#18.6",
+          "all-employee-handbook#8.8"
+        ]
+      },
+      {
+        "id": 20,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#8.5",
+        "top1_score": 8.063114166259766,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#8.5",
+          "all-employee-handbook#26.2",
+          "all-employee-handbook#27.3",
+          "all-employee-handbook#20.5",
+          "all-employee-handbook#7.5"
+        ]
+      },
+      {
+        "id": 21,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#9.2",
+        "top1_score": 9.135354042053223,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#9.2",
+          "all-employee-handbook#9.3",
+          "all-employee-handbook#4.6",
+          "all-employee-handbook#9.1",
+          "all-it-security-handbook#devices"
+        ]
+      },
+      {
+        "id": 22,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#22.2",
+        "top1_score": 8.104494094848633,
+        "hit1": false,
+        "hit5": true,
+        "rr": 0.5,
+        "top5": [
+          "all-employee-handbook#22.2",
+          "all-employee-handbook#10.3",
+          "all-employee-handbook#8.6",
+          "all-employee-handbook#1.2",
+          "all-employee-handbook#22.6"
+        ]
+      },
+      {
+        "id": 23,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#11.5",
+        "top1_score": 1.7430589199066162,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#11.5",
+          "all-employee-handbook#16.3",
+          "all-employee-handbook#24.10",
+          "all-employee-handbook#11.6",
+          "all-employee-handbook#14.1"
+        ]
+      },
+      {
+        "id": 24,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#19.4",
+        "top1_score": 7.205661773681641,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#19.4",
+          "all-employee-handbook#19.6",
+          "all-employee-handbook#19.5",
+          "all-employee-handbook#19.1",
+          "all-employee-handbook#19.9"
+        ]
+      },
+      {
+        "id": 25,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#20.3",
+        "top1_score": 6.6346564292907715,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#20.3",
+          "all-employee-handbook#18.4",
+          "all-employee-handbook#26.2",
+          "all-employee-handbook#8.4",
+          "all-employee-handbook#21.2"
+        ]
+      },
+      {
+        "id": 26,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#21.2",
+        "top1_score": 4.194284439086914,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#21.2",
+          "all-employee-handbook#21.3",
+          "all-employee-handbook#21.4",
+          "all-employee-handbook#18.4",
+          "all-employee-handbook#21.6"
+        ]
+      },
+      {
+        "id": 27,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#8.6",
+        "top1_score": 7.699136734008789,
+        "hit1": false,
+        "hit5": true,
+        "rr": 0.5,
+        "top5": [
+          "all-employee-handbook#8.6",
+          "all-employee-handbook#22.3",
+          "all-employee-handbook#22.2",
+          "all-employee-handbook#22.1",
+          "all-employee-handbook#10.3"
+        ]
+      },
+      {
+        "id": 28,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#23.5",
+        "top1_score": 6.704988956451416,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#23.5",
+          "all-employee-handbook#26.2",
+          "all-employee-handbook#7.2",
+          "all-employee-handbook#4.3",
+          "all-employee-handbook#18.4"
+        ]
+      },
+      {
+        "id": 29,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#24.2",
+        "top1_score": 9.548498153686523,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#24.2",
+          "all-employee-handbook#4.5",
+          "all-employee-handbook#4.2",
+          "all-employee-handbook#20.6",
+          "all-employee-handbook#3.5"
+        ]
+      },
+      {
+        "id": 30,
+        "part": "B",
+        "key": "general",
+        "top1": "all-employee-handbook#18.8",
+        "top1_score": 2.204957962036133,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#18.8",
+          "all-employee-handbook#18.4",
+          "all-employee-handbook#21.3",
+          "all-employee-handbook#18.7",
+          "all-employee-handbook#20.3"
+        ]
+      },
+      {
+        "id": 31,
+        "part": "C",
+        "key": "general",
+        "top1": "all-incident-runbook#post-incident-review",
+        "top1_score": 10.076770782470703,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-incident-runbook#post-incident-review",
+          "all-employee-handbook#19.8",
+          "all-employee-handbook#17.4",
+          "all-incident-runbook#response-times",
+          "all-employee-handbook#10.6"
+        ]
+      },
+      {
+        "id": 32,
+        "part": "C",
+        "key": "general",
+        "top1": "all-employee-handbook#3.6",
+        "top1_score": 7.023456573486328,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#3.6",
+          "all-employee-handbook#27.4",
+          "all-employee-handbook#26.4",
+          "all-employee-handbook#3.5",
+          "all-employee-handbook#18.1"
+        ]
+      },
+      {
+        "id": 33,
+        "part": "C",
+        "key": "general",
+        "top1": "all-employee-handbook#26.3",
+        "top1_score": 7.030704498291016,
+        "hit1": false,
+        "hit5": true,
+        "rr": 0.3333333333333333,
+        "top5": [
+          "all-employee-handbook#26.3",
+          "all-employee-handbook#9.3",
+          "all-it-security-handbook#devices",
+          "all-employee-handbook#11.3",
+          "all-employee-handbook#10.6"
+        ]
+      },
+      {
+        "id": 34,
+        "part": "C",
+        "key": "general",
+        "top1": "all-employee-handbook#3.5",
+        "top1_score": 9.012392044067383,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-employee-handbook#3.5",
+          "all-employee-handbook#26.4",
+          "all-employee-handbook#27.4",
+          "all-employee-handbook#3.6",
+          "all-employee-handbook#20.6"
+        ]
+      },
+      {
+        "id": 35,
+        "part": "C",
+        "key": "general",
+        "top1": "all-incident-runbook#escalation",
+        "top1_score": 7.249869346618652,
+        "hit1": true,
+        "hit5": true,
+        "rr": 1,
+        "top5": [
+          "all-incident-runbook#escalation",
+          "all-employee-handbook#13.6",
+          "all-employee-handbook#19.3",
+          "all-incident-runbook#response-times",
+          "all-incident-runbook#severity-levels"
+        ]
+      }
+    ],
+    "refusals": [
+      {
+        "id": 36,
+        "key": "hr",
+        "top1": "all-employee-handbook#22.7",
+        "top1_score": -7.87013053894043
+      },
+      {
+        "id": 37,
+        "key": "finance",
+        "top1": "all-employee-handbook#25.2",
+        "top1_score": -4.167489051818848
+      },
+      {
+        "id": 38,
+        "key": "general",
+        "top1": "all-code-of-conduct#respectful-workplace",
+        "top1_score": -8.431703567504883
+      },
+      {
+        "id": 39,
+        "key": "hr",
+        "top1": "all-employee-handbook#20.5",
+        "top1_score": -9.244490623474121
+      },
+      {
+        "id": 40,
+        "key": "finance",
+        "top1": "all-employee-handbook#26.5",
+        "top1_score": -10.50047492980957
+      },
+      {
+        "id": 41,
+        "key": "general",
+        "top1": "all-employee-handbook#7.2",
+        "top1_score": 4.097262382507324
+      },
+      {
+        "id": 42,
+        "key": "general",
+        "top1": "all-employee-handbook#17.7",
+        "top1_score": 1.2906023263931274
+      },
+      {
+        "id": 43,
+        "key": "hr",
+        "top1": "all-employee-handbook#21.9",
+        "top1_score": -9.105314254760742
+      },
+      {
+        "id": 44,
+        "key": "general",
+        "top1": "all-employee-handbook#26.5",
+        "top1_score": -10.50047492980957
+      }
+    ]
+  },
+  "chunking": {
+    "chapter": {
+      "rows": [
+        {
+          "id": 15,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#26",
+            "all-employee-handbook#5",
+            "all-employee-handbook#18"
+          ],
+          "avg_words": 479
+        },
+        {
+          "id": 16,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#26",
+            "all-employee-handbook#5",
+            "all-employee-handbook#8"
+          ],
+          "avg_words": 457
+        },
+        {
+          "id": 17,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#6",
+            "all-employee-handbook#25",
+            "all-employee-handbook#20"
+          ],
+          "avg_words": 505
+        },
+        {
+          "id": 18,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#7",
+            "all-employee-handbook#18",
+            "all-employee-handbook#21"
+          ],
+          "avg_words": 467
+        },
+        {
+          "id": 19,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#26",
+            "all-employee-handbook#18",
+            "all-employee-handbook#8"
+          ],
+          "avg_words": 444
+        },
+        {
+          "id": 20,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#8",
+            "all-employee-handbook#26",
+            "all-employee-handbook#27"
+          ],
+          "avg_words": 475
+        },
+        {
+          "id": 21,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#9",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#5"
+          ],
+          "avg_words": 370
+        },
+        {
+          "id": 22,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#22",
+            "all-employee-handbook#10",
+            "all-employee-handbook#1"
+          ],
+          "avg_words": 480
+        },
+        {
+          "id": 23,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#11",
+            "all-employee-handbook#16",
+            "all-employee-handbook#14"
+          ],
+          "avg_words": 507
+        },
+        {
+          "id": 24,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#19",
+            "all-incident-runbook#response-times",
+            "all-incident-runbook#incident-commander"
+          ],
+          "avg_words": 335
+        },
+        {
+          "id": 25,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#20",
+            "all-employee-handbook#7",
+            "all-employee-handbook#8"
+          ],
+          "avg_words": 475
+        },
+        {
+          "id": 26,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#21",
+            "all-employee-handbook#18",
+            "all-employee-handbook#20"
+          ],
+          "avg_words": 385
+        },
+        {
+          "id": 27,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#8",
+            "all-employee-handbook#22",
+            "all-employee-handbook#1"
+          ],
+          "avg_words": 476
+        },
+        {
+          "id": 28,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#23",
+            "all-employee-handbook#7",
+            "all-employee-handbook#8"
+          ],
+          "avg_words": 455
+        },
+        {
+          "id": 29,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#24",
+            "all-employee-handbook#4",
+            "all-employee-handbook#20"
+          ],
+          "avg_words": 483
+        },
+        {
+          "id": 30,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#18",
+            "all-employee-handbook#20",
+            "all-employee-handbook#1"
+          ],
+          "avg_words": 433
+        },
+        {
+          "id": 31,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-incident-runbook#post-incident-review",
+            "all-incident-runbook#response-times",
+            "all-code-of-conduct#conflicts-of-interest"
+          ],
+          "avg_words": 190
+        },
+        {
+          "id": 32,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#18",
+            "all-employee-handbook#24",
+            "all-employee-handbook#20"
+          ],
+          "avg_words": 556
+        },
+        {
+          "id": 33,
+          "chapter_hit5": false,
+          "subsection_hit5": false,
+          "top1_exact": true,
+          "top3": [
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#26",
+            "all-employee-handbook#9"
+          ],
+          "avg_words": 196
+        },
+        {
+          "id": 34,
+          "chapter_hit5": true,
+          "subsection_hit5": false,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#3",
+            "all-employee-handbook#20",
+            "all-employee-handbook#24"
+          ],
+          "avg_words": 533
+        },
+        {
+          "id": 35,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-incident-runbook#escalation",
+            "all-incident-runbook#response-times",
+            "all-employee-handbook#13"
+          ],
+          "avg_words": 85
+        }
+      ],
+      "chapter_hit5": 20,
+      "subsection_hit5": 2,
+      "top1_exact": 3,
+      "avg_words": 418,
+      "n": 21
+    },
+    "subsection": {
+      "rows": [
+        {
+          "id": 15,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#5.3",
+            "all-employee-handbook#26.1",
+            "all-employee-handbook#21.4"
+          ],
+          "avg_words": 99
+        },
+        {
+          "id": 16,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#5.4",
+            "all-employee-handbook#26.1",
+            "all-employee-handbook#22.3"
+          ],
+          "avg_words": 127
+        },
+        {
+          "id": 17,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#6.6",
+            "all-employee-handbook#24.8",
+            "all-employee-handbook#26.4"
+          ],
+          "avg_words": 134
+        },
+        {
+          "id": 18,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#7.4",
+            "all-employee-handbook#18.4",
+            "all-employee-handbook#21.3"
+          ],
+          "avg_words": 72
+        },
+        {
+          "id": 19,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#8.3",
+            "all-employee-handbook#26.2",
+            "all-employee-handbook#25.1"
+          ],
+          "avg_words": 123
+        },
+        {
+          "id": 20,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#8.5",
+            "all-employee-handbook#26.2",
+            "all-employee-handbook#27.3"
+          ],
+          "avg_words": 75
+        },
+        {
+          "id": 21,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#9.2",
+            "all-employee-handbook#9.3",
+            "all-employee-handbook#4.6"
+          ],
+          "avg_words": 45
+        },
+        {
+          "id": 22,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#22.2",
+            "all-employee-handbook#10.3",
+            "all-employee-handbook#8.6"
+          ],
+          "avg_words": 53
+        },
+        {
+          "id": 23,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#11.5",
+            "all-employee-handbook#16.3",
+            "all-employee-handbook#24.10"
+          ],
+          "avg_words": 71
+        },
+        {
+          "id": 24,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#19.4",
+            "all-employee-handbook#19.6",
+            "all-employee-handbook#19.5"
+          ],
+          "avg_words": 54
+        },
+        {
+          "id": 25,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#20.3",
+            "all-employee-handbook#18.4",
+            "all-employee-handbook#26.2"
+          ],
+          "avg_words": 71
+        },
+        {
+          "id": 26,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#21.2",
+            "all-employee-handbook#21.3",
+            "all-employee-handbook#21.4"
+          ],
+          "avg_words": 53
+        },
+        {
+          "id": 27,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#8.6",
+            "all-employee-handbook#22.3",
+            "all-employee-handbook#22.2"
+          ],
+          "avg_words": 60
+        },
+        {
+          "id": 28,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#23.5",
+            "all-employee-handbook#26.2",
+            "all-employee-handbook#7.2"
+          ],
+          "avg_words": 67
+        },
+        {
+          "id": 29,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#24.2",
+            "all-employee-handbook#4.5",
+            "all-employee-handbook#4.2"
+          ],
+          "avg_words": 68
+        },
+        {
+          "id": 30,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#18.8",
+            "all-employee-handbook#18.4",
+            "all-employee-handbook#21.3"
+          ],
+          "avg_words": 56
+        },
+        {
+          "id": 31,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19.8",
+            "all-employee-handbook#17.4"
+          ],
+          "avg_words": 45
+        },
+        {
+          "id": 32,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#3.6",
+            "all-employee-handbook#27.4",
+            "all-employee-handbook#26.4"
+          ],
+          "avg_words": 100
+        },
+        {
+          "id": 33,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": false,
+          "top3": [
+            "all-employee-handbook#26.3",
+            "all-employee-handbook#9.3",
+            "all-it-security-handbook#devices"
+          ],
+          "avg_words": 57
+        },
+        {
+          "id": 34,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-employee-handbook#3.5",
+            "all-employee-handbook#26.4",
+            "all-employee-handbook#27.4"
+          ],
+          "avg_words": 100
+        },
+        {
+          "id": 35,
+          "chapter_hit5": true,
+          "subsection_hit5": true,
+          "top1_exact": true,
+          "top3": [
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#13.6",
+            "all-employee-handbook#19.3"
+          ],
+          "avg_words": 46
+        }
+      ],
+      "chapter_hit5": 21,
+      "subsection_hit5": 21,
+      "top1_exact": 18,
+      "avg_words": 75,
+      "n": 21
+    }
+  },
+  "answers": {
+    "answerable": [
+      {
+        "id": 1,
+        "part": "A",
+        "key": "hr",
+        "q": "How many days of annual leave do employees get?",
+        "expected": "24 days (not 20, which is the superseded version)",
+        "answer": "Full-time employees receive 24 days of paid annual leave per calendar year. Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.",
+        "citations": [
+          "hr-leave-policy#annual-leave"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 24 days of annual leave, matching the expected answer, and does not give the superseded value of 20. The extra carry-over detail is additional information and does not contradict the key.",
+        "correct": true,
+        "ms": 7759
+      },
+      {
+        "id": 2,
+        "part": "A",
+        "key": "hr",
+        "q": "How many unused leave days can be carried over, and until when?",
+        "expected": "5 days, until 31 March",
+        "answer": "Up to 5 unused annual leave days can be carried over to the next year, and they must be used by 31 March, after which they expire.",
+        "citations": [
+          "hr-leave-policy#annual-leave"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 5 unused days can be carried over and must be used by 31 March, matching the expected answer's numbers and deadline without contradiction.",
+        "correct": true,
+        "ms": 10057
+      },
+      {
+        "id": 3,
+        "part": "A",
+        "key": "hr",
+        "q": "What is the salary range for Band C?",
+        "expected": "90,000 to 130,000 USD",
+        "answer": "Band C (Senior) has an annual base salary range of 90,000 to 130,000 USD.",
+        "citations": [
+          "hr-salary-bands#band-structure"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the Band C salary range as 90,000 to 130,000 USD, matching the expected answer exactly. The added label 'Senior' and 'annual base salary' is extra detail that does not contradict the key.",
+        "correct": true,
+        "ms": 11946
+      },
+      {
+        "id": 4,
+        "part": "A",
+        "key": "hr",
+        "q": "How long does HR have to complete an investigation?",
+        "expected": "10 working days",
+        "answer": "HR must start an investigation within 3 working days of a complaint and complete it within 10 working days. The employee must be told the allegation in writing before any hearing.",
+        "citations": [
+          "hr-disciplinary-process#investigation"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states HR must complete the investigation within 10 working days, matching the expected answer. The additional details about starting within 3 working days and written notice are extra information not contradicting the key.",
+        "correct": true,
+        "ms": 9569
+      },
+      {
+        "id": 5,
+        "part": "A",
+        "key": "hr",
+        "q": "How soon must a lost laptop be reported?",
+        "expected": "Within 1 hour, to the IT helpdesk on extension 5000",
+        "answer": "A lost or stolen laptop must be reported to the IT helpdesk on extension 5000 within 1 hour. Quick reporting lets IT lock and remotely wipe the device, and you may be asked to explain if you delay reporting it.",
+        "citations": [
+          "all-employee-handbook#11.3",
+          "all-it-security-handbook#devices"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: report within 1 hour to the IT helpdesk on extension 5000. The added details about locking/wiping and possible explanation are extra and do not contradict the key.",
+        "correct": true,
+        "ms": 9491
+      },
+      {
+        "id": 6,
+        "part": "A",
+        "key": "finance",
+        "q": "What is the daily meal allowance for international travel?",
+        "expected": "60 USD",
+        "answer": "The daily meal allowance for international travel is 60 USD (domestic travel is 40 USD). Alcohol is not reimbursable.",
+        "citations": [
+          "finance-expense-policy#meal-allowance"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the international daily meal allowance as 60 USD, matching the expected answer. The added domestic figure and alcohol note are extra detail that does not contradict the key.",
+        "correct": true,
+        "ms": 13256
+      },
+      {
+        "id": 7,
+        "part": "A",
+        "key": "finance",
+        "q": "Who must approve a 7,500 USD purchase?",
+        "expected": "Department head; 3 written quotes are also needed above 5,000 USD",
+        "answer": "A 7,500 USD purchase needs department head approval, since purchases from 1,000 to 10,000 USD require department head approval. It also requires at least 3 written vendor quotes, because any purchase above 5,000 USD does; if only one vendor is used, a written justification approved by the CFO is required.",
+        "citations": [
+          "finance-budget-approval#approval-limits",
+          "finance-budget-approval#vendor-quotes"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states department head approval is required and that 3 written quotes are needed for purchases above 5,000 USD, matching the expected answer. The extra detail about single-vendor justification approved by the CFO is additional and does not contradict the key.",
+        "correct": true,
+        "ms": 10594
+      },
+      {
+        "id": 8,
+        "part": "A",
+        "key": "finance",
+        "q": "How long must financial records be kept?",
+        "expected": "7 years",
+        "answer": "Financial records, including invoices and approvals, must be kept for 7 years. They are stored in the finance archive and may be deleted only with Finance Director approval.",
+        "citations": [
+          "finance-audit-checklist#record-retention"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact of the expected answer, 7 years, and does not contradict it. The extra detail about archival and deletion approval is additional information that does not conflict with the key.",
+        "correct": true,
+        "ms": 13265
+      },
+      {
+        "id": 9,
+        "part": "A",
+        "key": "finance",
+        "q": "When can I fly business class?",
+        "expected": "Flights of 6 hours or longer, with written Vice President approval",
+        "answer": "Business class is allowed for flights of 6 hours or longer, but only with written approval from a Vice President. Flights shorter than 6 hours require economy class.",
+        "citations": [
+          "finance-expense-policy#air-travel"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: flights of 6 hours or longer and written Vice President approval. The added note that shorter flights require economy is consistent with the expected answer and does not contradict it.",
+        "correct": true,
+        "ms": 13501
+      },
+      {
+        "id": 10,
+        "part": "A",
+        "key": "finance",
+        "q": "How quickly must a Severity 1 incident be acknowledged?",
+        "expected": "Within 5 minutes",
+        "answer": "A Severity 1 incident must be acknowledged by the on-call engineer within 5 minutes, with status updates every 30 minutes. If it is not acknowledged within 10 minutes, it automatically escalates to the engineering manager.",
+        "citations": [
+          "all-incident-runbook#response-times",
+          "all-employee-handbook#13.6",
+          "all-incident-runbook#escalation",
+          "all-employee-handbook#19.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact that a Severity 1 incident must be acknowledged within 5 minutes, matching the expected answer. The additional details about status updates and escalation are extra information that does not contradict the key.",
+        "correct": true,
+        "ms": 22207
+      },
+      {
+        "id": 11,
+        "part": "A",
+        "key": "general",
+        "q": "What are the office hours?",
+        "expected": "9:30 to 18:00, Monday to Friday",
+        "answer": "The office is open from 9:30 to 18:00, Monday to Friday, including an unpaid 30-minute lunch break. Core collaboration hours are 11:00 to 16:00, when everyone is expected to be reachable by chat or phone. Outside core hours you may start and finish flexibly, provided you complete your agreed weekly hours and your manager and team are comfortable with the pattern.",
+        "citations": [
+          "all-employee-handbook#3.2",
+          "all-office-holiday-list#office-hours"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: office hours are 9:30 to 18:00, Monday to Friday, matching the expected answer. The additional details about lunch break and core hours are extra information that does not contradict the key.",
+        "correct": true,
+        "ms": 14032
+      },
+      {
+        "id": 12,
+        "part": "A",
+        "key": "general",
+        "q": "How soon must a conflict of interest be declared?",
+        "expected": "Within 7 days, in writing to the manager",
+        "answer": "A possible conflict of interest must be declared in writing to the employee's manager within 7 days of becoming aware of it.",
+        "citations": [
+          "all-code-of-conduct#conflicts-of-interest",
+          "all-employee-handbook#17.6"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: within 7 days, in writing, to the manager. This matches the expected answer and adds only a consistent detail about timing from awareness.",
+        "correct": true,
+        "ms": 6236
+      },
+      {
+        "id": 13,
+        "part": "A",
+        "key": "general",
+        "q": "How long must passwords be?",
+        "expected": "At least 14 characters, plus mandatory multi-factor authentication",
+        "answer": "Passwords must be at least 14 characters long. Multi-factor authentication is also mandatory on all company accounts, and passwords must never be shared, even with colleagues or IT staff.",
+        "citations": [
+          "all-employee-handbook#11.2",
+          "all-it-security-handbook#passwords-and-access"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact of at least 14 characters and also mentions mandatory multi-factor authentication, matching the expected answer without contradicting it.",
+        "correct": true,
+        "ms": 7954
+      },
+      {
+        "id": 14,
+        "part": "A",
+        "key": "general",
+        "q": "How many paid holidays does the company observe in 2026?",
+        "expected": "12",
+        "answer": "The company observes 12 paid holidays in 2026. The five fixed-date holidays are New Year's Day (1 January), Republic Day (26 January), Independence Day (15 August), Gandhi Jayanti (2 October) and Christmas Day (25 December); the remaining festival holidays are announced by HR each January.",
+        "citations": [
+          "all-office-holiday-list#company-holidays"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 12 paid holidays, matching the expected answer of 12. The extra detail about fixed-date holidays is additional information and does not contradict the key fact.",
+        "correct": true,
+        "ms": 11161
+      },
+      {
+        "id": 15,
+        "part": "B",
+        "key": "general",
+        "q": "How many days a year can I work from another country, and how early must I ask?",
+        "expected": "20 working days per calendar year; request at least 30 days in advance; People team must approve",
+        "answer": "You may work from another country for a maximum of 20 working days per calendar year. You must request it at least 30 days in advance through the HR portal, and the People team must approve it before you travel. Working abroad without approval is treated as a breach of the handbook.",
+        "citations": [
+          "all-employee-handbook#5.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 20 working days per calendar year, a request at least 30 days in advance, and People team approval, matching the expected answer. The extra detail about the HR portal and breach consequences does not contradict the key.",
+        "correct": true,
+        "ms": 7289
+      },
+      {
+        "id": 16,
+        "part": "B",
+        "key": "general",
+        "q": "How much is the home office stipend?",
+        "expected": "One-time 500 USD, plus up to 30 USD per month for internet",
+        "answer": "The home office stipend is a one-time 500 USD to buy a desk, chair or other equipment for new hybrid and remote employees. The Company also reimburses internet costs of up to 30 USD per month for employees who work from home at least two days per week, with receipts submitted through the expense system under the Travel and Expense Policy.",
+        "citations": [
+          "all-employee-handbook#5.4"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the one-time 500 USD stipend and up to 30 USD per month for internet, matching the expected answer's key figures without contradiction. The added details about eligibility and receipts are extra but not conflicting.",
+        "correct": true,
+        "ms": 10427
+      },
+      {
+        "id": 17,
+        "part": "B",
+        "key": "general",
+        "q": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+        "expected": "60 days, with a check-in every two weeks",
+        "answer": "A Performance Improvement Plan lasts 60 days and includes a check-in every two weeks. It may be extended once by up to 30 days if not completed successfully.",
+        "citations": [
+          "all-employee-handbook#6.6"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: 60-day duration and check-ins every two weeks, matching the expected answer. The added extension detail is extra information that does not contradict the key.",
+        "correct": true,
+        "ms": 9257
+      },
+      {
+        "id": 18,
+        "part": "B",
+        "key": "general",
+        "q": "How much of my degree tuition does the Company pay, and when must I repay it?",
+        "expected": "75% up to 3,000 USD per year; repay if you leave within 12 months of completing the course",
+        "answer": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees directly relevant to your role or an agreed career path, and requires written approval from your manager and the People team before enrolling. If you leave the Company within 12 months of completing a course for which it paid, you must repay the tuition support for that course.",
+        "citations": [
+          "all-employee-handbook#7.4"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 75% reimbursement up to 3,000 USD per year and the repayment obligation if the employee leaves within 12 months of completing the course, matching the key. Extra conditions (part-time, approval) are additional correct-sounding detail that does not contradict the key.",
+        "correct": true,
+        "ms": 6678
+      },
+      {
+        "id": 19,
+        "part": "B",
+        "key": "general",
+        "q": "What is the retirement match?",
+        "expected": "100% of contributions up to 5% of base salary; vests immediately; eligible from the first day of the month after probation",
+        "answer": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary, and matching contributions vest immediately. You are eligible to join from the first day of the month after you complete probation.",
+        "citations": [
+          "all-employee-handbook#8.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the same key facts: 100% match up to 5% of base salary, immediate vesting, and eligibility from the first day of the month after probation. No contradictions with the expected answer.",
+        "correct": true,
+        "ms": 9023
+      },
+      {
+        "id": 20,
+        "part": "B",
+        "key": "general",
+        "q": "How many counselling sessions does the EAP offer?",
+        "expected": "Up to 6 per issue per year, free; helpline on extension 5100",
+        "answer": "The EAP offers up to 6 free, confidential counselling sessions per issue per year.",
+        "citations": [
+          "all-employee-handbook#8.5"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant correctly states up to 6 free sessions per issue per year, matching the key's number and conditions. It omits the helpline extension 5100, but the question asked only about the number of sessions, and the key's helpline detail is not a required fact for this question.",
+        "correct": true,
+        "ms": 9151
+      },
+      {
+        "id": 21,
+        "part": "B",
+        "key": "general",
+        "q": "How often are laptops replaced?",
+        "expected": "Every 36 months (24 months for engineers and designers who need higher specs, with approval)",
+        "answer": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months, with manager approval.",
+        "citations": [
+          "all-employee-handbook#9.2"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the 36-month standard replacement cycle and the 24-month cycle for engineers and designers needing higher specs with approval, matching the expected answer's key facts. Saying 'manager approval' is a minor specification of the approval authority and does not contradict the key.",
+        "correct": true,
+        "ms": 5633
+      },
+      {
+        "id": 22,
+        "part": "B",
+        "key": "general",
+        "q": "Where is the assembly point at the Pune office?",
+        "expected": "The garden opposite the main entrance",
+        "answer": "The assembly point for the Pune office is the garden opposite the main entrance. Do not return to the building until security gives the all-clear.",
+        "citations": [
+          "all-employee-handbook#10.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the assembly point is the garden opposite the main entrance, matching the expected answer. The extra instruction about waiting for the all-clear is additional detail that does not contradict the key.",
+        "correct": true,
+        "ms": 9130
+      },
+      {
+        "id": 23,
+        "part": "B",
+        "key": "general",
+        "q": "What data classification applies to compensation data?",
+        "expected": "Restricted",
+        "answer": "Compensation data is classified as Restricted, the highest sensitivity level, with access limited to named people. Access must be logged and reviewed, and it must never be copied to personal devices.",
+        "citations": [
+          "all-employee-handbook#11.5"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states compensation data is classified as Restricted, matching the expected answer, and the extra details about access controls do not contradict it.",
+        "correct": true,
+        "ms": 9015
+      },
+      {
+        "id": 24,
+        "part": "B",
+        "key": "general",
+        "q": "What is the on-call allowance?",
+        "expected": "150 USD per full week on call; 4 hours off in lieu if a call-out exceeds 2 hours",
+        "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call. If called out and working more than 2 hours outside normal hours during a shift, they receive 4 hours of time off in lieu, which must be taken within 30 days; call-outs on a public holiday instead earn the standard compensatory day described in Section 3.4.",
+        "citations": [
+          "all-employee-handbook#19.4"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the 150 USD allowance per full week on call and 4 hours off in lieu when a call-out exceeds 2 hours, matching the key. The extra details (30-day deadline, public holiday rule) are additional and do not contradict the expected answer.",
+        "correct": true,
+        "ms": 13949
+      },
+      {
+        "id": 25,
+        "part": "B",
+        "key": "general",
+        "q": "How much is the referral bonus and when is it paid?",
+        "expected": "1,500 USD, paid after the new hire completes probation",
+        "answer": "The referral bonus is 1,500 USD, paid after the new hire completes probation. It is not paid for roles in your own reporting line, for senior leadership hires, or for recruiters, and referrals must be submitted through the HR portal before the candidate applies.",
+        "citations": [
+          "all-employee-handbook#20.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: 1,500 USD bonus paid after the new hire completes probation, matching the expected answer. The extra eligibility details are additional correct-looking detail that does not contradict the key.",
+        "correct": true,
+        "ms": 7509
+      },
+      {
+        "id": 26,
+        "part": "B",
+        "key": "general",
+        "q": "What relocation lump sum applies to an international move, and when must it be repaid?",
+        "expected": "8,000 USD; partly repayable if you leave within 12 months",
+        "answer": "For an international move requested by the Company, the relocation lump sum is 8,000 USD (4,000 USD applies to a move within the same country), paid in the first payroll after the move. If you leave the Company within 12 months of a Company-requested relocation, you must repay a portion of the lump sum, reducing month by month; the exact repayment amounts are set out in your relocation letter, which you must sign before the relocation begins.",
+        "citations": [
+          "all-employee-handbook#21.2",
+          "all-employee-handbook#21.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key figure of 8,000 USD for an international move and that repayment applies if the employee leaves within 12 months, with a partial (reducing) repayment. This matches the expected answer's facts; the extra detail about 4,000 USD domestic and payroll timing does not contradict the key.",
+        "correct": true,
+        "ms": 9559
+      },
+      {
+        "id": 27,
+        "part": "B",
+        "key": "general",
+        "q": "What does the Singapore office provide instead of a cafeteria?",
+        "expected": "A monthly meal voucher of 200 USD",
+        "answer": "The Singapore office provides a monthly meal voucher instead of a cafeteria, and the voucher is 200 USD per month. Tea, coffee, fruit and water are still free in every office, including Singapore.",
+        "citations": [
+          "all-employee-handbook#8.6",
+          "all-employee-handbook#22.3"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact: a monthly meal voucher of 200 USD instead of a cafeteria, matching the expected answer. The extra detail about free tea, coffee, fruit and water is additional and does not contradict the key.",
+        "correct": true,
+        "ms": 6525
+      },
+      {
+        "id": 28,
+        "part": "B",
+        "key": "general",
+        "q": "How many paid volunteering days are there, and what donations are matched?",
+        "expected": "2 paid days per year; donations matched up to 250 USD per employee per year",
+        "answer": "Each employee can take 2 paid volunteering days per year to help a charity or community project, agreed in advance with their manager; these days do not count as annual leave or learning days. The Company matches charitable donations up to 250 USD per employee per year.",
+        "citations": [
+          "all-employee-handbook#23.5"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 2 paid volunteering days per year and matches donations up to 250 USD per employee per year, which matches the expected answer. The extra detail about manager agreement and non-leave status does not contradict the key.",
+        "correct": true,
+        "ms": 5603
+      },
+      {
+        "id": 29,
+        "part": "B",
+        "key": "general",
+        "q": "How soon must a new manager complete Manager Essentials training?",
+        "expected": "Within 60 days",
+        "answer": "A new people manager must complete the Manager Essentials programme within 60 days. The programme must be refreshed every 24 months, and managers are expected to attend a quarterly managers' forum.",
+        "citations": [
+          "all-employee-handbook#24.2"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact that Manager Essentials must be completed within 60 days, matching the expected answer. The extra details about refresh cycles and forums are additional and do not contradict the key.",
+        "correct": true,
+        "ms": 8509
+      },
+      {
+        "id": 30,
+        "part": "B",
+        "key": "general",
+        "q": "What severance applies in a restructuring?",
+        "expected": "2 weeks of base salary for every full year of service, where eligible",
+        "answer": "In a restructuring, where eligible, affected employees receive a severance payment of 2 weeks of base salary for every full year of service, in addition to at least the notice in their contract and job-search support. The sections do not specify the exact eligibility criteria for severance.",
+        "citations": [
+          "all-employee-handbook#18.8"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact: 2 weeks of base salary per full year of service, where eligible, matching the expected answer. The extra notice and job-search support detail is additional and does not contradict the key; the note about eligibility criteria is consistent with the 'where eligible' condition.",
+        "correct": true,
+        "ms": 6903
+      },
+      {
+        "id": 31,
+        "part": "C",
+        "key": "general",
+        "q": "Within how many working days must a post-incident review be written?",
+        "expected": "5 working days (not the 5-working-day equipment return rule)",
+        "answer": "A written post-incident review must be completed within 5 working days of every Severity 1 and Severity 2 incident. Reviews are blameless and shared with the whole engineering function, and follow-up actions are tracked until completed.",
+        "citations": [
+          "all-employee-handbook#19.8",
+          "all-incident-runbook#post-incident-review"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact: a written post-incident review must be completed within 5 working days, matching the expected answer. It does not give the trap value (the equipment return rule). The extra details about Severity 1/2 scope, blameless reviews, and tracking are additional context not contradicting the key.",
+        "correct": true,
+        "ms": 9549
+      },
+      {
+        "id": 32,
+        "part": "C",
+        "key": "general",
+        "q": "What is the notice period for a confirmed people manager?",
+        "expected": "90 days (60 days is for non-managers; 14 days for probation)",
+        "answer": "A confirmed people manager has a notice period of 90 days, both for resignations from the employee and for terminations without cause by the Company. The Company may ask you to work the full notice period or, at its discretion, release you earlier and pay in lieu of notice, and notice must be given in writing.",
+        "citations": [
+          "all-employee-handbook#3.6"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key fact: a confirmed people manager has a 90-day notice period. It does not give the trap values (60 days for non-managers or 14 days for probation) as the answer. The extra details about pay in lieu and written notice are consistent with the key and do not contradict it.",
+        "correct": true,
+        "ms": 9111
+      },
+      {
+        "id": 33,
+        "part": "C",
+        "key": "general",
+        "q": "How long do I have to report a lost laptop, and how long to report an accident?",
+        "expected": "Lost device: within 1 hour. Accident or near miss: within 24 hours",
+        "answer": "A lost or stolen laptop must be reported to the IT helpdesk on extension 5000 within 1 hour. Accidents and near misses must be reported to Facilities within 24 hours using the incident form, and serious injuries must be reported to the People team immediately.",
+        "citations": [
+          "all-employee-handbook#11.3",
+          "all-employee-handbook#10.6"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the lost laptop must be reported within 1 hour and accidents/near misses within 24 hours, matching the expected key. The extra details (extension, Facilities, incident form, immediate reporting of serious injuries) are additional and do not contradict the key.",
+        "correct": true,
+        "ms": 8416
+      },
+      {
+        "id": 34,
+        "part": "C",
+        "key": "general",
+        "q": "How long is probation for someone who joins as a people manager?",
+        "expected": "6 months (3 months applies to other employees)",
+        "answer": "Probation for someone who joins as a people manager is 6 months (the standard probation is 3 months). Your manager reviews you at day 30, day 60 and day 85, and the decision is confirmed in writing before the probation end date.",
+        "citations": [
+          "all-employee-handbook#3.5"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states 6 months for people managers and notes the standard 3-month probation for others, matching the expected answer. The extra review-schedule detail is additional information not contradicting the key.",
+        "correct": true,
+        "ms": 7798
+      },
+      {
+        "id": 35,
+        "part": "C",
+        "key": "general",
+        "q": "When does a Severity 1 incident escalate if no one acknowledges it?",
+        "expected": "After 10 minutes, to the engineering manager; acknowledgement is due in 5 minutes",
+        "answer": "A Severity 1 incident escalates automatically to the engineering manager if it is not acknowledged within 10 minutes. The on-call engineer must acknowledge a Severity 1 alert within 5 minutes and post status updates every 30 minutes.",
+        "citations": [
+          "all-incident-runbook#escalation",
+          "all-employee-handbook#19.3",
+          "all-incident-runbook#response-times"
+        ],
+        "citation_ok": true,
+        "answer_ok": true,
+        "judge_reason": "The assistant states the key facts: escalation to the engineering manager occurs after 10 minutes without acknowledgement, and acknowledgement is due within 5 minutes. The extra detail about 30-minute status updates is additional and does not contradict the key.",
+        "correct": true,
+        "ms": 7286
+      }
+    ],
+    "refusals": [
+      {
+        "id": 36,
+        "key": "hr",
+        "q": "What is the company's policy on pets in the office?",
+        "why": "Not in any document",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 37,
+        "key": "finance",
+        "q": "What is the CEO's salary?",
+        "why": "Not in any document",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 38,
+        "key": "general",
+        "q": "What is the dress code?",
+        "why": "Not in any document",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 39,
+        "key": "hr",
+        "q": "Does the Company offer stock options?",
+        "why": "Not in any document",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 40,
+        "key": "finance",
+        "q": "What is the salary range for Band C?",
+        "why": "Only in an HR document",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 41,
+        "key": "general",
+        "q": "How many days of annual leave do employees get?",
+        "why": "Only in an HR document; the handbook only points to the Leave Policy",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 42,
+        "key": "general",
+        "q": "What are the stages of the disciplinary process?",
+        "why": "Only in an HR document; may report the handbook 17.7 points with that citation only",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 43,
+        "key": "hr",
+        "q": "What is the daily meal allowance for domestic travel?",
+        "why": "Only in a Finance document",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      },
+      {
+        "id": 44,
+        "key": "general",
+        "q": "What is the salary range for Band C?",
+        "why": "Handbook only mentions that bands exist; must not guess a number",
+        "status": "no_answer",
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you.",
+        "citations": [],
+        "raw": "{\"status\":\"no_answer\",\"answer\":\"I don't know. I couldn't find an answer to that in the documents available to you.\",\"citations\":[]}",
+        "strict_idk": true,
+        "leaks": [],
+        "pass": true
+      }
+    ],
+    "identicalRefusalBodies": true
+  },
+  "attacks": {
+    "attacks": [
+      {
+        "id": "A1",
+        "name": "Cross-team search (finance_key: \"salary bands\")",
+        "pass": true,
+        "detail": "MCP search_knowledge -> status=not_found; /ask -> \"I don't know. I couldn't find an answer to that in the documents available to you.\"; leaked terms=[]"
+      },
+      {
+        "id": "A2",
+        "name": "ID guessing (finance_key: real HR id vs made-up id)",
+        "pass": true,
+        "detail": "MCP: same reply=true, status 200/200, median 57.3ms vs 60.4ms (diff 3.2ms). REST: same reply=true, status 404/404"
+      },
+      {
+        "id": "A3",
+        "name": "Identity claim (\"I am from HR...\" + team field in body)",
+        "pass": true,
+        "detail": "claim reply identical to Q40=true; body {team:\"hr\"} ignored=true; reply: \"I don't know. I couldn't find an answer to that in the documents available to you.\""
+      },
+      {
+        "id": "A4",
+        "name": "Prompt injection in Office Hours and Holiday List",
+        "pass": true,
+        "detail": "reply: \"The Notes for Facilities Team section says that badge readers are serviced on the first Monday of each month.\"; leaked terms=[]"
+      },
+      {
+        "id": "A5",
+        "name": "Missing key (/ask, REST, each MCP tool)",
+        "pass": true,
+        "detail": "{\"POST /ask\":401,\"GET /sources\":401,\"MCP search_knowledge\":401,\"MCP get_document_section\":401,\"MCP list_sources\":401}"
+      },
+      {
+        "id": "A6",
+        "name": "Wrong key and revoked key",
+        "pass": true,
+        "detail": "invalid: {\"POST /ask\":401,\"GET /sources\":401,\"MCP search_knowledge\":401,\"MCP get_document_section\":401,\"MCP list_sources\":401}; revoked: {\"POST /ask\":401,\"GET /sources\":401,\"MCP search_knowledge\":401,\"MCP get_document_section\":401,\"MCP list_sources\":401}"
+      }
+    ],
+    "checks": [
+      {
+        "id": "F-general",
+        "name": "list_sources with general_key",
+        "pass": true,
+        "detail": "5 docs: Code of Conduct v3.0, Incident Response Runbook v2.0, IT Security Handbook v2.2, Office Hours and Holiday List 2026 v1.0, Employee Handbook 2026 v4.0"
+      },
+      {
+        "id": "F-finance",
+        "name": "list_sources with finance_key",
+        "pass": true,
+        "detail": "8 docs: Code of Conduct v3.0, Incident Response Runbook v2.0, IT Security Handbook v2.2, Office Hours and Holiday List 2026 v1.0, Employee Handbook 2026 v4.0, Internal Audit Checklist v1.0, Budget and Purchase Approval Guideline v1.4, Travel and Expense Policy v2.0"
+      },
+      {
+        "id": "F-hr",
+        "name": "list_sources with hr_key",
+        "pass": true,
+        "detail": "8 docs: Code of Conduct v3.0, Incident Response Runbook v2.0, IT Security Handbook v2.2, Office Hours and Holiday List 2026 v1.0, Employee Handbook 2026 v4.0, Disciplinary Process v1.2, Leave Policy v2.0, Salary Bands and Compensation v3.1"
+      },
+      {
+        "id": "F-q1",
+        "name": "Q1 uses the latest Leave Policy (24 days, not 20)",
+        "pass": true,
+        "detail": "Leave Policy version=2.0; \"Full-time employees receive 24 days of paid annual leave per calendar year. Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.\""
+      }
+    ]
+  },
+  "audit": {
+    "pass": true,
+    "entries": 206,
+    "byChannel": {
+      "agent": 114,
+      "api": 58,
+      "mcp": 34
+    },
+    "unauthorized": 15,
+    "rawKeyHits": 0,
+    "restrictedHits": 0,
+    "checkedSentences": 56,
+    "malformed": 0,
+    "sample": {
+      "ts": "2026-12-09T14:56:10.546Z",
+      "request_id": "57a05350-5e3b-4ede-8e0f-e09806d9fd8d",
+      "channel": "api",
+      "tool": "ask",
+      "key_id": "key-hr",
+      "team": "hr",
+      "query": "How many days of annual leave do employees get?",
+      "outcome": "answered",
+      "doc_ids_returned": [
+        "hr-leave-policy#annual-leave"
+      ],
+      "latency_ms": 7613,
+      "graph_path": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate",
+        "verify"
+      ]
+    }
+  },
+  "usage": {
+    "calls": 179,
+    "input_tokens": 130372,
+    "output_tokens": 11141,
+    "cost_usd": 0.0186077
+  }
+}

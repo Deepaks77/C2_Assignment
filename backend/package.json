@@ -1,0 +1,34 @@
+{
+  "name": "secure-knowledge-assistant-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Secure Knowledge Assistant: RAG + LangGraph + MCP + REST API with server-side access control",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "models:download": "node scripts/download-models.js",
+    "ingest": "node scripts/ingest.js",
+    "ingest:chapter": "node scripts/ingest.js --all",
+    "graph": "node scripts/draw-graph.js",
+    "test": "node --test \"test/*.test.js\"",
+    "eval": "node eval/run.js",
+    "eval:retrieval": "node eval/run.js --only retrieval,chunking",
+    "eval:attacks": "node eval/run.js --only attacks",
+    "mcp:demo": "node scripts/mcp-client-demo.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@huggingface/transformers": "^4.3.2",
+    "@langchain/core": "^1.5.1",
+    "@langchain/langgraph": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "gray-matter": "^4.0.3",
+    "zod": "^4.6.7"
+  }
+}

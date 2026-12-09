@@ -1,0 +1,33 @@
+# LangGraph agent
+
+Generated from the compiled graph by `npm run graph` (backend/scripts/draw-graph.js).
+
+```mermaid
+%%{init: {'flowchart': {'curve': 'linear'}}}%%
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	route(route)
+	retrieve(retrieve)
+	grade(grade)
+	rewrite(rewrite)
+	generate(generate)
+	verify(verify)
+	refuse(refuse)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> route;
+	generate --> verify;
+	refuse --> __end__;
+	retrieve --> grade;
+	rewrite --> retrieve;
+	route -.-> retrieve;
+	route -.-> refuse;
+	grade -.-> generate;
+	grade -.-> rewrite;
+	grade -.-> refuse;
+	verify -.-> refuse;
+	verify -.-> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2;
+	classDef first fill-opacity:0;
+	classDef last fill:#bfb6fc;
+
+```
